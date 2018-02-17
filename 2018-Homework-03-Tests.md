@@ -1,0 +1,1 @@
+[Gist](https://gist.github.com/Qwertycrackers/b1a01bcd59bf84e18652490a290505b0)
